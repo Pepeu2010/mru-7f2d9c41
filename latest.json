@@ -1,9 +1,9 @@
 {
-  "tag": "v2.7.1",
-  "version": "2.7.1",
-  "apkUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/download/v2.7.1/MediaRush-v2.7.1.apk",
-  "releaseUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/tag/v2.7.1",
-  "sizeBytes": 233418612,
-  "sha256": "c68096cbc2cfe65ee6344eaad4bc9fe854f883a7fc5412f36c16f0e7e8c5cd20",
-  "notes": "Sua foto agora abre uma conversa com o Assistente de leitura. Confira contatos, veja o texto lido e ajuste a foto. O reconhecimento roda gratuitamente no aparelho."
+  "releaseUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/tag/v2.6.8",
+  "notes": "Scanner automático, câmera manual e galeria com recorte e rotação. Leitura com progresso por linha e conferência de nomes e telefones na foto.",
+  "sizeBytes": 233418037,
+  "version": "2.6.8",
+  "sha256": "ec6823cfdf4021688a771522cbf02b803cc2d81cf63ae19fccd22ddd558e13f8",
+  "apkUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/download/v2.6.8/MediaRush-v2.6.8.apk",
+  "tag": "v2.6.8"
 }
