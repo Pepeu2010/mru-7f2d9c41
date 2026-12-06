@@ -1,9 +1,9 @@
 {
-  "tag": "v2.7.3",
-  "version": "2.7.3",
-  "apkUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/download/v2.7.3/MediaRush-v2.7.3.apk",
-  "releaseUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/tag/v2.7.3",
-  "sizeBytes": 233418612,
-  "sha256": "65e4501b7aa1e8da71298ab3862d16716ba8625c511c2a9bfeb79f15818dc94e",
-  "notes": "Sua foto agora abre uma conversa com o Assistente de leitura. Confira contatos, veja o texto lido e ajuste a foto. O leitor identifica nomes e telefones em tabelas inclinadas e roda gratuitamente no aparelho."
+  "tag": "v2.7.5",
+  "version": "2.7.5",
+  "apkUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/download/v2.7.5/MediaRush-v2.7.5.apk",
+  "releaseUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/tag/v2.7.5",
+  "sizeBytes": 233436724,
+  "sha256": "917e39b3e213559ff1644f68df55886385694479c6afc2287feec2b4946ca79b",
+  "notes": "Leitura gratuita no aparelho com conferência independente de nome e telefone. Ajustes renovados e indicador de digitação na conversa."
 }
