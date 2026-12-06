@@ -1,9 +1,9 @@
 {
-  "tag": "v2.7.5",
-  "version": "2.7.5",
-  "apkUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/download/v2.7.5/MediaRush-v2.7.5.apk",
-  "releaseUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/tag/v2.7.5",
-  "sizeBytes": 233436724,
-  "sha256": "917e39b3e213559ff1644f68df55886385694479c6afc2287feec2b4946ca79b",
-  "notes": "Leitura gratuita no aparelho com conferência independente de nome e telefone. Ajustes renovados e indicador de digitação na conversa."
+  "tag": "v2.7.6",
+  "version": "2.7.6",
+  "apkUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/download/v2.7.6/MediaRush-v2.7.6.apk",
+  "releaseUrl": "https://github.com/Pepeu2010/mru-7f2d9c41/releases/tag/v2.7.6",
+  "sizeBytes": 233453108,
+  "sha256": "6e30a3b84523894d2da5515177e0d67fcc1c39b76e15b9c73b1372f3d28e841a",
+  "notes": "Leitura offline aprimorada com o número inteiro no reconhecedor e releitura das células duvidosas."
 }
